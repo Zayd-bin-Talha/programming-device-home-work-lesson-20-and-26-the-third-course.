@@ -1,0 +1,684 @@
+lesson 7
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int half;
+
+    cout << "enter a number\n";
+    cin >> half;
+    cout <<" the half of " <<half <<" is " <<half /2;
+    return 0;
+}
+
+
+lesson 9
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int A;
+    int a;
+    int s;
+
+    cout << "enter a number\n";
+    cin >> A;
+    cout << "enter a number\n";
+    cin >> a;
+    cout << "enter a number\n";
+    cin >> s;
+    cout << A + a + s;
+    return 0;
+}
+
+
+lesson 10 something
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int m1;
+    int m2;
+    int m3;
+
+    cout << "enter  your mark\n";
+    cin >> m1;
+    cout << "enter  your mark\n";
+    cin >> m2;
+    cout << "enter  your mark\n";
+    cin >> m3;
+    cout << (m1 + m2 + m3) / 3;
+
+    return 0;
+}
+
+
+lesson 15
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int a;
+    int b;
+
+    cout << "enter  a num\n";
+    cin >> a;
+    cout << "enter  a num\n";
+    cin >> b;
+
+    int A = a * b;
+
+    cout << A << endl;
+
+    return 0;
+}
+
+
+lesson 16
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int a;
+	int d;
+	cout << "enter A and D\n";
+	cin >> a;
+	cin >> d;
+	float A;
+	A = a * sqrt(pow(d, 2) - pow(a, 2));
+	cout << " the area is : " << A << endl;
+}
+
+
+lesson 17
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int a;
+    int b;
+
+    cout << "enter  a num\n";
+    cin >> a;
+    cout << "enter  b num\n";
+    cin >> b;
+
+    int A = (a * b) / 2;
+
+    cout << A << endl;
+
+    return 0;
+}
+
+
+
+lesson 18
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int r;
+	cout << "enter r and \n";
+	cin >> r;
+	float A;
+	A = (3.14) * pow(r, 2);
+	cout << " the area is : " << ceil(A) <<endl;
+}
+
+
+
+lesson 19
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int d;
+
+    cout << "enter  a num\n";
+    cin >> d;
+
+    int A = (3.14 * (d * d)) / 4;
+
+    cout << A << endl;
+
+    return 0;
+}
+
+
+
+
+UPDATED LESSON 19
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int d;
+	cout << "enter d and \n";
+	cin >> d;
+	float A;
+	A = (3.14 * pow(d, 2)) / 4;
+	cout << " the area is : " << ceil(A) <<endl;
+}
+
+
+
+
+lesson 20
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int aa;
+
+    cout << "enter  a num\n";
+    cin >> aa;
+
+    int A = (3.14 * (aa * aa)) / 4;
+
+    cout << A << endl;
+
+    return 0;
+}
+
+
+
+UPDATED LESSON 20
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int a;
+	cout << "enter a and \n";
+	cin >> a;
+	float A;
+	A = (3.14 * pow(a, 2)) / 4;
+	cout << " the area is : " << ceil(A) <<endl;
+}
+
+
+
+lesson 21
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int l;
+
+    cout << "enter  a num\n";
+    cin >> l;
+
+    int A = (l * l) / (3.14 * 4);
+
+    cout << A << endl;
+
+    return 0;
+}
+
+
+
+
+UPDATED LESSON 21
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int l;
+	cout << "enter l and \n";
+	cin >> l;
+	float A;
+	A = pow(l, 2) / (4 * 3.14);
+	cout << " the area is : " << floor(A) <<endl;
+}
+
+
+
+
+UPDATED LESSON 22
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int a;
+	int b;
+	cout << "enter a and b \n";
+	cin >> a;
+	cin >> b;
+	float A;
+	A = (3.14 * pow(b, 2) / 4) * (2 * a - b) / (2 * a + b);
+	cout << " the area is : " <<floor(A) <<endl;
+}
+
+
+
+
+lesson 22
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    float b;
+    float a;
+
+    cout << "enter  a num\n";
+    cin >> b;
+    cout << "enter  a num\n";
+    cin >> a;
+
+    float A = (3.14 * b * b / 4) * (2 * a - b) / (2 * a + b);
+
+    cout << A << endl;
+
+    return 0;
+}
+
+
+
+
+LESSON UPDATED 22
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int a;
+	int b;
+	cout << "enter a and b \n";
+	cin >> a;
+	cin >> b;
+	float A;
+	A = (3.14 * pow(b, 2) / 4) * (2 * a - b) / (2 * a + b);
+	cout << " the area is : " <<floor(A) <<endl;
+}
+
+
+
+lesson 23
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int a;
+	int b;
+	int c;
+	cout << "enter a and b and c\n";
+	cin >> a;
+	cin >> b;
+	cin >> c;
+	float p;
+	p = (a + b + c) / 2;
+	float A;
+	A = 3.14 * pow((a * b * c) / (4 * sqrt(p * (p - a) * (p - b) * (p - c))), 2);
+	cout << " the area is : " <<round(A) <<endl;
+}
+
+
+
+
+lesson 31
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int a;
+
+    cout << "enter  a num\n";
+    cin >> a;
+
+    int A = a * a;
+    int q = a * a * a;
+    int w = a * a * a * a;
+
+    cout << A << endl;
+    cout << q << endl;
+    cout << w << endl;
+
+
+    return 0;
+}
+
+
+
+
+LESSON UPDATED 31
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int p;
+
+	int a;
+	int b;
+	int c;
+	cout << "enter p\n";
+	cin >> p;
+	a = pow(p, 2);
+	b = pow(p, 3);
+	c = pow(p, 4);
+	cout << round(a) << " : " << round(b) << " : " << round(c) << " : " << endl;
+}
+
+
+
+
+lesson 32
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int p;
+
+	int a;
+	int b;
+	cout << "enter p and a\n";
+	cin >> p;
+	cin >> a;
+	b = pow(p, a);
+	cout << round(b) << endl;
+}
+
+
+
+
+LESSON UPDATED 32
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main() {
+	int num;
+	int m;
+	cout << "enter a number and the power\n";
+	cin >> num;
+	cin >> m;
+	cout << round(pow(num, m)) << endl;
+}
+
+
+
+
+lesson 35
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    float penny;
+    float nickels;
+    float dime;
+    float quat;
+    float doll;
+
+    cout << "enter the pennies\n";
+    cin >> penny;
+    cout << "enter the nickels\n";
+    cin >> nickels;
+    cout << "enter the dimes\n";
+    cin >> dime;
+    cout << "enter the quaters\n";
+    cin >> quat;
+    cout << "enter the dollars\n";
+    cin >> doll;
+
+    float tpenny = penny * 1 + nickels * 5 + dime * 10 + quat * 25 + doll * 100;
+    cout <<"total pennies is : " << tpenny << endl;
+    float tdollars = tpenny / 100;
+    cout << "total dollars is : " << tdollars << endl;
+
+    return 0;
+}
+
+
+
+lesson 39
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	float tot;
+	float rem;
+
+	cout << "enter the total bill\n";
+	cin >> tot;
+	cout << "enter the cash paid\n";
+	cin >> rem;
+	float remainder = tot - rem;
+	cout << "the remainder is : " << remainder << endl;
+}
+
+
+
+lesson 40
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	float billvalue;
+	float tottal;
+
+	cout << "enter the total bill\n";
+	cin >> billvalue;
+
+	float total = billvalue * 1.1;
+	float tatel = total * 1.16;
+	cout << "the remainder is : " << tatel << endl;
+}
+
+
+
+lesson 42
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+	int sec;
+	int min;
+	int hr;
+	int day;
+
+	cout << "enter the sec\n";
+	cin >> sec;
+	cout <<"enter the min\n";
+	cin >> min;
+	cout << "enter the hr\n";
+	cin >> hr;
+	cout << "enter the days\n";
+	cin >> day;
+
+	int totsec = sec * 1 + min * 60 + hr * 3600 + day * 86400;
+
+	cout << "the total seconds is : " << totsec << endl;
+}
+
+
+
+
+UPDATED LESSON 42
+#include<iostream>
+#include <cmath>
+
+using namespace std;
+
+int main()
+{
+	int sec;
+	int min;
+	int hr;
+	int day;
+
+	cout << "enter the sec\n";
+	cin >> sec;
+	cout <<"enter the min\n";
+	cin >> min;
+	cout << "enter the hr\n";
+	cin >> hr;
+	cout << "enter the days\n";
+	cin >> day;
+
+	int totsec = sec * 1 + min * 60 + hr * 3600 + day * 86400;
+
+	cout << "the total seconds is : " << round(totsec) << endl;
+}
+
+
+
+
+lesson 43
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+	int sec;
+
+	cout << "enter the total sec\n";
+	cin >> sec;
+
+	int secondsperday = 24 * 60 * 60;
+	int secondsperhour = 60 * 60;
+	int secondspmin = 60;
+
+	cout << sec <<endl;
+	int numdays = sec / secondsperday;
+	int remainder = sec % secondsperday;
+	cout << numdays <<endl;
+	
+	int numhrs = remainder / secondsperhour;
+	int rem = remainder % secondsperhour;
+	cout << numhrs << endl;
+	
+	int nummins = rem / secondspmin;
+	int jem = rem % secondspmin; //this is also a remainder
+	cout << nummins <<endl;
+	cout << jem <<endl <<endl;
+	cout << " the number of days is : " << numdays << ": number of hours is : " << numhrs << ": number of minets :" << nummins << ": number of seconds is : " << jem << endl;
+
+	return 0;
+}
+
+
+
+
+UPDATED LESSON 43
+#include<iostream>
+#include<cmath>
+
+using namespace std;
+
+int main()
+{
+	int sec;
+
+	cout << "enter the total sec\n";
+	cin >> sec;
+
+	int secondsperday = 24 * 60 * 60;
+	int secondsperhour = 60 * 60;
+	int secondspmin = 60;
+
+	cout << sec << endl;
+	int numdays = sec / secondsperday;
+	int remainder = sec % secondsperday;
+	cout << numdays << endl;
+
+	int numhrs = remainder / secondsperhour;
+	int rem = remainder % secondsperhour;
+	cout << numhrs << endl;
+
+	int nummins = rem / secondspmin;
+	int jem = rem % secondspmin; //this is also a remainder
+	cout << nummins << endl;
+	cout << jem << endl << endl;
+	cout << " the number of days is : " << round(numdays) << ": number of hours is : " << round(numhrs) << ": number of minets :" << round(nummins) << ": number of seconds is : " << round(jem) << endl;
+
+	return 0;
+}
+
+
+
+
+lesson 47
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+	int leonamount;
+	int monthlypayment;
+
+	cout << "enter leon amount and the monthly payment\n";
+	cin >> leonamount;
+	cin >> monthlypayment;
+
+	int totalmonths = leonamount / monthlypayment;
+	cout << totalmonths << endl;
+	return 0;
+}
+
+
+
+
+lesson 48
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+	int leonamount;
+	int months;
+
+	cout << "enter leon amount and the months\n";
+	cin >> leonamount;
+	cin >> months;
+
+	int montglypayment = leonamount / months;
+	cout << montglypayment << endl;
+	return 0;
+}
